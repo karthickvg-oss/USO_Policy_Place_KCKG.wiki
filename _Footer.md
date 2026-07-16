@@ -1,1 +1,1 @@
-All Rights Reserved @2026
+Copyright © 2026 Novo Nordisk Inc. 800, Scudders Mill Rd, Plainsboro, NJ 08536; All rights reserved.
